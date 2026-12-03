@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Practical Programs in C++ (C++17)
 
 ## Project Overview
@@ -106,3 +107,6 @@ g++ -std=c++17 -Wall -Wextra 01_Ambulance_Dispatch_AStar.cpp -o ambulance.exe
 ```
 
 See `COMPILE_AND_RUN.txt` for copy-paste PowerShell commands for all 63 programs.
+=======
+# AI-lab
+>>>>>>> 474bd724407537b6241fcac89e2a4b65ee8542fa
