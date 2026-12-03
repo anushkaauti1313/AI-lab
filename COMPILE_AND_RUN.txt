@@ -1,0 +1,219 @@
+# Windows PowerShell Compile and Run Commands for All 63 AI Practical Programs
+# Open PowerShell inside the AI_Practical_Programs_CPP folder:
+# cd "$HOME\OneDrive\Desktop\AI_Practical_Programs_CPP"
+
+# ==============================================================================
+# 1. Uninformed_Search
+# ==============================================================================
+g++ -std=c++17 -Wall -Wextra .\Uninformed_Search\03_Campus_Evacuation_BFS_DFS.cpp -o 03_campus.exe
+.\03_campus.exe
+
+g++ -std=c++17 -Wall -Wextra .\Uninformed_Search\04_Hospital_Robot_BFS_DFS.cpp -o 04_hospital.exe
+.\04_hospital.exe
+
+g++ -std=c++17 -Wall -Wextra .\Uninformed_Search\05_Water_Network_Connectivity.cpp -o 05_water.exe
+.\05_water.exe
+
+# ==============================================================================
+# 2. Informed_Search
+# ==============================================================================
+g++ -std=c++17 -Wall -Wextra .\Informed_Search\01_Ambulance_Dispatch_AStar.cpp -o 01_ambulance.exe
+.\01_ambulance.exe
+
+g++ -std=c++17 -Wall -Wextra .\Informed_Search\06_Smart_City_Navigation_AStar.cpp -o 06_smart_city.exe
+.\06_smart_city.exe
+
+g++ -std=c++17 -Wall -Wextra .\Informed_Search\06b_Warehouse_Robot_AStar.cpp -o 06b_warehouse.exe
+.\06b_warehouse.exe
+
+g++ -std=c++17 -Wall -Wextra .\Informed_Search\07_Tourist_Route_AStar.cpp -o 07_tourist_astar.exe
+.\07_tourist_astar.exe
+
+g++ -std=c++17 -Wall -Wextra .\Informed_Search\08_Tourist_Route_Greedy_Best_First.cpp -o 08_tourist_gbfs.exe
+.\08_tourist_gbfs.exe
+
+# ==============================================================================
+# 3. Adversarial_Search
+# ==============================================================================
+g++ -std=c++17 -Wall -Wextra .\Adversarial_Search\02_Connect_3_Minimax.cpp -o 02_connect3.exe
+.\02_connect3.exe
+
+g++ -std=c++17 -Wall -Wextra .\Adversarial_Search\13_Tic_Tac_Toe_Minimax.cpp -o 13_tictactoe.exe
+.\13_tictactoe.exe
+
+# ==============================================================================
+# 4. Planning_Algorithms
+# ==============================================================================
+g++ -std=c++17 -Wall -Wextra .\Planning_Algorithms\09_Warehouse_Robot_Goal_Stack_Planning.cpp -o 09_warehouse_gsp.exe
+.\09_warehouse_gsp.exe
+
+g++ -std=c++17 -Wall -Wextra .\Planning_Algorithms\10_Smart_Home_Goal_Stack_Planning.cpp -o 10_smarthome_gsp.exe
+.\10_smarthome_gsp.exe
+
+g++ -std=c++17 -Wall -Wextra .\Planning_Algorithms\11_Hospital_Admission_Goal_Stack_Planning.cpp -o 11_admission_gsp.exe
+.\11_admission_gsp.exe
+
+g++ -std=c++17 -Wall -Wextra .\Planning_Algorithms\12_Symposium_Partial_Order_Planning.cpp -o 12_symposium_pop.exe
+.\12_symposium_pop.exe
+
+# ==============================================================================
+# 5. Constraint_Satisfaction_Problems
+# ==============================================================================
+g++ -std=c++17 -Wall -Wextra .\Constraint_Satisfaction_Problems\14_Exam_Timetable_CSP.cpp -o 14_exam_csp.exe
+.\14_exam_csp.exe
+
+g++ -std=c++17 -Wall -Wextra .\Constraint_Satisfaction_Problems\15_Classroom_Allocation_CSP.cpp -o 15_classroom_csp.exe
+.\15_classroom_csp.exe
+
+g++ -std=c++17 -Wall -Wextra .\Constraint_Satisfaction_Problems\16_Hospital_Employee_Scheduling_CSP.cpp -o 16_shift_csp.exe
+.\16_shift_csp.exe
+
+g++ -std=c++17 -Wall -Wextra .\Constraint_Satisfaction_Problems\17_Map_Coloring_CSP.cpp -o 17_map_csp.exe
+.\17_map_csp.exe
+
+g++ -std=c++17 -Wall -Wextra .\Constraint_Satisfaction_Problems\18_Airline_Crew_Assignment_CSP.cpp -o 18_crew_csp.exe
+.\18_crew_csp.exe
+
+g++ -std=c++17 -Wall -Wextra .\Constraint_Satisfaction_Problems\19_Job_Scheduling_CSP.cpp -o 19_job_csp.exe
+.\19_job_csp.exe
+
+g++ -std=c++17 -Wall -Wextra .\Constraint_Satisfaction_Problems\20_Delivery_Assignment_CSP.cpp -o 20_delivery_csp.exe
+.\20_delivery_csp.exe
+
+g++ -std=c++17 -Wall -Wextra .\Constraint_Satisfaction_Problems\21_Student_Project_Allocation_CSP.cpp -o 21_project_csp.exe
+.\21_project_csp.exe
+
+g++ -std=c++17 -Wall -Wextra .\Constraint_Satisfaction_Problems\22_N_Queens_CSP.cpp -o 22_nqueens_csp.exe
+.\22_nqueens_csp.exe
+
+# ==============================================================================
+# 6. Genetic_Algorithm
+# ==============================================================================
+g++ -std=c++17 -Wall -Wextra .\Genetic_Algorithm\23_TSP_Delivery_Route_GA.cpp -o 23_tsp_ga.exe
+.\23_tsp_ga.exe
+
+g++ -std=c++17 -Wall -Wextra .\Genetic_Algorithm\24_Employee_Task_Assignment_GA.cpp -o 24_emp_ga.exe
+.\24_emp_ga.exe
+
+g++ -std=c++17 -Wall -Wextra .\Genetic_Algorithm\25_Exam_Timetable_GA.cpp -o 25_exam_ga.exe
+.\25_exam_ga.exe
+
+g++ -std=c++17 -Wall -Wextra .\Genetic_Algorithm\26_Electric_Vehicle_Routing_GA.cpp -o 26_ev_ga.exe
+.\26_ev_ga.exe
+
+g++ -std=c++17 -Wall -Wextra .\Genetic_Algorithm\27_Production_Scheduling_GA.cpp -o 27_prod_ga.exe
+.\27_prod_ga.exe
+
+g++ -std=c++17 -Wall -Wextra .\Genetic_Algorithm\28_Cloud_Task_Allocation_GA.cpp -o 28_cloud_ga.exe
+.\28_cloud_ga.exe
+
+g++ -std=c++17 -Wall -Wextra .\Genetic_Algorithm\29_Traffic_Signal_Timing_GA.cpp -o 29_traffic_ga.exe
+.\29_traffic_ga.exe
+
+g++ -std=c++17 -Wall -Wextra .\Genetic_Algorithm\30_Economic_Load_Dispatch_GA.cpp -o 30_eld_ga.exe
+.\30_eld_ga.exe
+
+g++ -std=c++17 -Wall -Wextra .\Genetic_Algorithm\31_Network_Routing_GA.cpp -o 31_net_ga.exe
+.\31_net_ga.exe
+
+g++ -std=c++17 -Wall -Wextra .\Genetic_Algorithm\32_Feature_Selection_GA.cpp -o 32_feat_ga.exe
+.\32_feat_ga.exe
+
+g++ -std=c++17 -Wall -Wextra .\Genetic_Algorithm\33_Neural_Network_Hyperparameter_GA.cpp -o 33_nn_ga.exe
+.\33_nn_ga.exe
+
+g++ -std=c++17 -Wall -Wextra .\Genetic_Algorithm\34_Wireless_Sensor_Placement_GA.cpp -o 34_wsn_ga.exe
+.\34_wsn_ga.exe
+
+# ==============================================================================
+# 7. Particle_Swarm_Optimization
+# ==============================================================================
+g++ -std=c++17 -Wall -Wextra .\Particle_Swarm_Optimization\35_Traffic_Signal_Timing_PSO.cpp -o 35_traffic_pso.exe
+.\35_traffic_pso.exe
+
+g++ -std=c++17 -Wall -Wextra .\Particle_Swarm_Optimization\36_Electric_Vehicle_Delivery_PSO.cpp -o 36_ev_pso.exe
+.\36_ev_pso.exe
+
+g++ -std=c++17 -Wall -Wextra .\Particle_Swarm_Optimization\37_Cloud_VM_Allocation_PSO.cpp -o 37_cloud_pso.exe
+.\37_cloud_pso.exe
+
+g++ -std=c++17 -Wall -Wextra .\Particle_Swarm_Optimization\38_Wireless_Sensor_Placement_PSO.cpp -o 38_wsn_pso.exe
+.\38_wsn_pso.exe
+
+g++ -std=c++17 -Wall -Wextra .\Particle_Swarm_Optimization\39_Economic_Load_Dispatch_PSO.cpp -o 39_eld_pso.exe
+.\39_eld_pso.exe
+
+g++ -std=c++17 -Wall -Wextra .\Particle_Swarm_Optimization\40_Production_Scheduling_PSO.cpp -o 40_prod_pso.exe
+.\40_prod_pso.exe
+
+g++ -std=c++17 -Wall -Wextra .\Particle_Swarm_Optimization\41_Water_Distribution_PSO.cpp -o 41_water_pso.exe
+.\41_water_pso.exe
+
+g++ -std=c++17 -Wall -Wextra .\Particle_Swarm_Optimization\42_Solar_Panel_Tilt_Angle_PSO.cpp -o 42_solar_pso.exe
+.\42_solar_pso.exe
+
+g++ -std=c++17 -Wall -Wextra .\Particle_Swarm_Optimization\43_Neural_Network_Hyperparameter_PSO.cpp -o 43_nn_pso.exe
+.\43_nn_pso.exe
+
+g++ -std=c++17 -Wall -Wextra .\Particle_Swarm_Optimization\44_Feature_Selection_Binary_PSO.cpp -o 44_feat_bpso.exe
+.\44_feat_bpso.exe
+
+g++ -std=c++17 -Wall -Wextra .\Particle_Swarm_Optimization\45_Network_Routing_PSO.cpp -o 45_net_pso.exe
+.\45_net_pso.exe
+
+g++ -std=c++17 -Wall -Wextra .\Particle_Swarm_Optimization\46_Medical_Image_Segmentation_PSO.cpp -o 46_seg_pso.exe
+.\46_seg_pso.exe
+
+# ==============================================================================
+# 8. Ant_Colony_Optimization
+# ==============================================================================
+g++ -std=c++17 -Wall -Wextra .\Ant_Colony_Optimization\47_TSP_Delivery_Route_ACO.cpp -o 47_tsp_aco.exe
+.\47_tsp_aco.exe
+
+g++ -std=c++17 -Wall -Wextra .\Ant_Colony_Optimization\48_Ambulance_Routing_ACO.cpp -o 48_amb_aco.exe
+.\48_amb_aco.exe
+
+g++ -std=c++17 -Wall -Wextra .\Ant_Colony_Optimization\49_Network_Routing_ACO.cpp -o 49_net_aco.exe
+.\49_net_aco.exe
+
+g++ -std=c++17 -Wall -Wextra .\Ant_Colony_Optimization\50_Tourist_Route_ACO.cpp -o 50_tourist_aco.exe
+.\50_tourist_aco.exe
+
+g++ -std=c++17 -Wall -Wextra .\Ant_Colony_Optimization\51_Job_Scheduling_ACO.cpp -o 51_job_aco.exe
+.\51_job_aco.exe
+
+g++ -std=c++17 -Wall -Wextra .\Ant_Colony_Optimization\52_Warehouse_Robot_Pathfinding_ACO.cpp -o 52_wh_aco.exe
+.\52_wh_aco.exe
+
+g++ -std=c++17 -Wall -Wextra .\Ant_Colony_Optimization\53_Electric_Vehicle_Routing_ACO.cpp -o 53_ev_aco.exe
+.\53_ev_aco.exe
+
+g++ -std=c++17 -Wall -Wextra .\Ant_Colony_Optimization\54_Water_Network_Design_ACO.cpp -o 54_water_aco.exe
+.\54_water_aco.exe
+
+g++ -std=c++17 -Wall -Wextra .\Ant_Colony_Optimization\55_Feature_Selection_ACO.cpp -o 55_feat_aco.exe
+.\55_feat_aco.exe
+
+g++ -std=c++17 -Wall -Wextra .\Ant_Colony_Optimization\56_Medical_Image_Segmentation_ACO.cpp -o 56_seg_aco.exe
+.\56_seg_aco.exe
+
+g++ -std=c++17 -Wall -Wextra .\Ant_Colony_Optimization\57_Telecom_Tower_Placement_ACO.cpp -o 57_tower_aco.exe
+.\57_tower_aco.exe
+
+g++ -std=c++17 -Wall -Wextra .\Ant_Colony_Optimization\58_Exam_Timetable_ACO.cpp -o 58_exam_aco.exe
+.\58_exam_aco.exe
+
+# ==============================================================================
+# 9. Mixed_AI_Problems
+# ==============================================================================
+g++ -std=c++17 -Wall -Wextra .\Mixed_AI_Problems\59_Warehouse_6x6_AStar.cpp -o 59_wh_astar.exe
+.\59_wh_astar.exe
+
+g++ -std=c++17 -Wall -Wextra .\Mixed_AI_Problems\60_Warehouse_6x6_Best_First_Search.cpp -o 60_wh_bfs.exe
+.\60_wh_bfs.exe
+
+g++ -std=c++17 -Wall -Wextra .\Mixed_AI_Problems\61_College_Timetable_Search.cpp -o 61_tt_search.exe
+.\61_tt_search.exe
+
+g++ -std=c++17 -Wall -Wextra .\Mixed_AI_Problems\62_College_Timetable_CSP.cpp -o 62_tt_csp.exe
+.\62_tt_csp.exe
